@@ -28,7 +28,7 @@ export default function Portfolio() {
             "React/Next.js Development",
             "Mobile App Development",
             "Enterprise Solutions Architecture",
-            "Computer Science Graduate Student"
+            "M.S. Computer Science"
         ];
 
         const timeout = setTimeout(() => {
@@ -130,7 +130,7 @@ export default function Portfolio() {
 
                                 <Button
                                     className="group relative px-8 py-4 text-lg font-semibold rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl"
-                                    onClick={() => window.open('/assets/images/aboutme/_resume_v1.pdf', '_blank')}
+                                    onClick={() => window.open('/assets/images/aboutme/WD_Resume.pdf', '_blank')}
                                     style={{
                                         background: theme === 'dark'
                                             ? 'linear-gradient(#1f2937, #1f2937) padding-box, linear-gradient(315deg, #3b82f6, #9333ea) border-box'
@@ -195,9 +195,9 @@ export default function Portfolio() {
                         <div>
                             <h3 className={cn("text-2xl font-bold mb-6", themeConfig.text.accent)}>WHO IS CARLOS</h3>
                             <p className={cn(themeConfig.typography.body, "mb-6")}>
-                                A passionate Full Stack Developer with 5+ years of experience building enterprise-level applications.
-                                Currently pursuing my Master's in Computer Science at Northeastern University with a focus on
-                                software Engineering and Data Mining
+                                A passionate Full Stack Developer with 5+ years of production experience building websites,
+                                web applications, and e-commerce platforms. M.S. in Computer Science from Northeastern University
+                                (May 2026), with experience building internal systems used by 200+ employees.
                             </p>
                             <p className={cn(themeConfig.typography.body, "mb-6")}>
                                 I specialize in JavaScript, React, Next.js, Node.js, and have extensive experience with
@@ -216,18 +216,18 @@ export default function Portfolio() {
                             </div>
                         </div>
 
-                        <div className="grid grid-cols-2 gap-14">
+                            <div className="grid grid-cols-2 gap-14">
                             <div className={cn(themeConfig.backgrounds.card, "p-6 text-center")}>
-                                <div className={cn(themeConfig.stats.blue, "mb-2")}>5+</div>
-                                <div className={themeConfig.text.secondary}>Enterprise Systems</div>
+                                <div className={cn(themeConfig.stats.blue, "mb-2")}>6+</div>
+                                <div className={themeConfig.text.secondary}>Internal Systems</div>
                             </div>
                             <div className={cn(themeConfig.backgrounds.card, "p-6 text-center")}>
                                 <div className={cn(themeConfig.stats.purple, "mb-2")}>200+</div>
                                 <div className={themeConfig.text.secondary}>Employees Served</div>
                             </div>
                             <div className={cn(themeConfig.backgrounds.card, "p-6 text-center")}>
-                                <div className={cn(themeConfig.stats.green, "mb-2")}>40%</div>
-                                <div className={themeConfig.text.secondary}>Efficiency Improvement</div>
+                                <div className={cn(themeConfig.stats.green, "mb-2")}>60%</div>
+                                <div className={themeConfig.text.secondary}>Manual Process Reduction</div>
                             </div>
                             <div className={cn(themeConfig.backgrounds.card, "p-6 text-center")}>
                                 <div className={cn(themeConfig.stats.yellow, "mb-2")}>500+</div>
@@ -322,32 +322,78 @@ export default function Portfolio() {
                     </div>
 
                     <div className="space-y-8">
-                        {/* Current Role */}
+                        {/* CareCircle */}
+                        <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-8 border-l-4 border-indigo-600 dark:border-indigo-400">
+                            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Independent Software Developer</h3>
+                                    <p className="text-indigo-600 dark:text-indigo-300 text-lg">CareCircle</p>
+                                </div>
+                                <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">Mar 2026 – Present</div>
+                            </div>
+                            <ul className="text-gray-700 dark:text-gray-300 space-y-2">
+                                <li>• Built CareCircle, a production multi-tenant web platform for BC's CLBC-funded service providers</li>
+                                <li>• Delivered member management, finance, compliance reporting, RBAC, and audit trails</li>
+                                <li>• Built offline-first Flutter mobile apps for field staff covering ISP goals, medication records, and GPS transport</li>
+                            </ul>
+                        </div>
+
+                        {/* Northeastern TA */}
+                        <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-8 border-l-4 border-purple-600 dark:border-purple-400">
+                            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Teaching Assistant, CS 5610 Web Development</h3>
+                                    <p className="text-purple-600 dark:text-purple-300 text-lg">Khoury College of Computer Sciences, Northeastern University</p>
+                                </div>
+                                <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">Jan 2025 – Sep 2025</div>
+                            </div>
+                            <ul className="text-gray-700 dark:text-gray-300 space-y-2">
+                                <li>• Conducted code reviews, mentorship, and technical consultations for graduate students</li>
+                                <li>• Evaluated assignments and gave detailed feedback aligned with course learning objectives</li>
+                            </ul>
+                        </div>
+
+                        {/* Lanecar */}
+                        <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-8 border-l-4 border-cyan-600 dark:border-cyan-400">
+                            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                                <div>
+                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">IT Specialist, Software Development</h3>
+                                    <p className="text-cyan-600 dark:text-cyan-300 text-lg">Lanecar LLC & Four Corners Community Services</p>
+                                </div>
+                                <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">Sep 2024 – Dec 2024</div>
+                            </div>
+                            <ul className="text-gray-700 dark:text-gray-300 space-y-2">
+                                <li>• Built a reusable module framework and shared UI foundation for new application modules</li>
+                                <li>• Worked remotely with a US-based team supporting community services and logistics</li>
+                            </ul>
+                        </div>
+
+                        {/* AECI */}
                         <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-8 border-l-4 border-red-600 dark:border-red-400">
                             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
                                 <div>
-                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Software Developer</h3>
+                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">Software Developer & Data Analyst</h3>
                                     <p className="text-blue-600 dark:text-blue-300 text-lg">AECI Explosives (formerly AEL Intelligent Blasting)</p>
                                 </div>
                                 <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">Sep 2017 – Aug 2024</div>
                             </div>
                             <ul className="text-gray-700 dark:text-gray-300 space-y-2">
-                                <li>• Architected and delivered 5+ enterprise-level internal systems serving 200+ employees</li>
-                                <li>• Designed high-performance PHP web applications with 40% efficiency improvement</li>
-                                <li>• Reduced manual processes by 60% through automation</li>
+                                <li>• Built 6+ internal systems used by 200+ employees across vehicle, safety, production, and inventory</li>
+                                <li>• Connected SAP ERP to biometric and high-security padlock systems, cutting manual processes by 60%</li>
+                                <li>• Rebuilt Archive Management from WordPress to Next.js and folded Safety into the MineOps platform</li>
                             </ul>
                         </div>
 
                         {/* Education */}
-                        <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-8 border-l-4 border-yellow-600 dark:yellow-purple-400">
+                        <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-8 border-l-4 border-yellow-600 dark:border-yellow-400">
                             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
                                 <div>
-                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">M.S. Computer Science</h3>
-                                    <p className="text-purple-600 dark:text-purple-300 text-lg">Northeastern University</p>
+                                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">M.S. in Computer Science</h3>
+                                    <p className="text-yellow-600 dark:text-yellow-300 text-lg">Northeastern University, Khoury College of Computer Sciences</p>
                                 </div>
-                                <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">Expected Dec 2025</div>
+                                <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">May 2026</div>
                             </div>
-                            <p className="text-gray-700 dark:text-gray-300">Concentrations: Intelligence and Modeling/Simulations | GPA: ~3.80/4.00</p>
+                            <p className="text-gray-700 dark:text-gray-300">Vancouver, BC | B.Sc. in ICT, University of Education, Winneba (Nov 2014)</p>
                         </div>
 
                         {/* Freelance */}
@@ -360,9 +406,9 @@ export default function Portfolio() {
                                 <div className="text-gray-600 dark:text-gray-400 mt-2 lg:mt-0">Aug 2015 – Aug 2024</div>
                             </div>
                             <ul className="text-gray-700 dark:text-gray-300 space-y-2">
-                                <li>• Developed multiple client projects including E-Recruitment, School Management Systems</li>
+                                <li>• Built client websites and systems including e-commerce, e-recruitment, and school management</li>
+                                <li>• Integrated payment and shipping providers (Stripe, PayPal, Flutterwave, Paystack, DHL)</li>
                                 <li>• Delivered IT training programs to 500+ Ghana Prison Service personnel</li>
-                                <li>• Created e-commerce platforms and logistics solutions</li>
                             </ul>
                         </div>
                     </div>

@@ -122,7 +122,7 @@ export default function Footer() {
             ))}
           </div>
           <p className="mt-8 text-base  md:mt-0 md:order-1">{/* text-gray-400 */}
-            &copy; 2016-2025 by EDCARTECH All Rights Reserved
+            &copy; 2016-2026 by EDCARTECH All Rights Reserved
           </p>
 
           <a href="#" className="mt-8 text-base  md:mt-0 md:order-1" >{/* text-gray-400 */}
