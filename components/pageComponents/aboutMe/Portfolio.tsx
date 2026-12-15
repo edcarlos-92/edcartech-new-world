@@ -442,17 +442,17 @@ export default function Portfolio() {
                             </div>
                         </div>
 
-                        {/* TimeOasis */}
+                        {/* CareCircle */}
                         <div className="bg-white/50 dark:bg-white/5 backdrop-blur-sm rounded-lg p-6 hover:bg-white/70 dark:hover:bg-white/10 transition-all duration-300">
                             <div className="flex items-center gap-3 mb-4">
                                 <div className="w-12 h-12 bg-gradient-to-r from-purple-500 to-purple-600 rounded-lg flex items-center justify-center">
                                     <BriefcaseIcon className="w-6 h-6 text-white" />
                                 </div>
-                                <h3 className="text-xl font-bold text-gray-900 dark:text-white">TimeOasis</h3>
+                                <h3 className="text-xl font-bold text-gray-900 dark:text-white">CareCircle</h3>
                             </div>
-                            <p className="text-gray-700 dark:text-gray-300 mb-4">Leave Management SaaS Platform</p>
+                            <p className="text-gray-700 dark:text-gray-300 mb-4">Multi-tenant platform for CLBC-funded service providers</p>
                             <div className="flex flex-wrap gap-2 mb-4">
-                                {['React', 'Node.js', 'MySQL', 'Prisma'].map((tech) => (
+                                {['Next.js', 'Flutter', 'RBAC', 'Multi-tenant'].map((tech) => (
                                     <span key={tech} className="px-3 py-1 bg-purple-500/20 text-purple-600 dark:text-purple-300 rounded-full text-sm">
                                         {tech}
                                     </span>
